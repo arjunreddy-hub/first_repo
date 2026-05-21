@@ -1,2 +1,2 @@
-# first_repo
-my First Repository of Github
+# First_Repo
+My First Repository of Github.
